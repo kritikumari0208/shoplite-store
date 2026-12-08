@@ -2,7 +2,7 @@
 
 A responsive e-commerce product browser built for the **Leegality Frontend Engineer assessment**. It uses the public [DummyJSON Products API](https://dummyjson.com/docs/products).
 
-**Live demo:** _add link after deployment_
+**Live demo:** https://shoplite-store.vercel.app
 
 **Stack:** React 19 (JavaScript) · React Router 7 · Tailwind CSS 4 · Three.js · Vite · Vitest + Testing Library
 
